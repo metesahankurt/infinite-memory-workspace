@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "memories",
+  "info": {
+    "singularName": "memory",
+    "pluralName": "memories",
+    "displayName": "Memory",
+    "description": "A user memory with an image and a story"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": false
+    },
+    "story": {
+      "type": "richtext",
+      "required": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "positionX": {
+      "type": "decimal",
+      "required": false,
+      "default": 0
+    },
+    "positionY": {
+      "type": "decimal",
+      "required": false,
+      "default": 0
+    }
+  }
+}
